@@ -1,0 +1,48 @@
+name: torneo_futbol
+description: "Aplicación de gestión del Torneo Internacional Ciudad Rodrigo"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icons iOS
+  cupertino_icons: ^1.0.8
+
+  # Selección de imágenes (escudos)
+  image_picker: ^1.1.1
+
+  # Guardar cartel en galería
+  path_provider: ^2.1.2
+  permission_handler: ^11.3.0
+
+
+  # Icono de la app
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+# ---------------- ICONO APP ----------------
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo_torneo.jpg"
+  remove_alpha_ios: true
+
+# ---------------- FLUTTER ----------------
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo_torneo.jpg
+    - assets/cartel.jpeg
+
